@@ -16,7 +16,7 @@ const services = [
       "مقاسات مختلفة",
       "ضمان على الجودة",
     ],
-    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=800&h=600&fit=crop",
+    image: "/assets/services/cover.png",
   },
   {
     title: "الستائر",
@@ -29,7 +29,7 @@ const services = [
       "مقاسات حسب الطلب",
       "حماية من الشمس",
     ],
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800&h=600&fit=crop",
+    image: "/assets/services/curtains.png",
   },
   {
     title: "بياضات الركن",
@@ -42,7 +42,7 @@ const services = [
       "سهولة الغسيل",
       "ألوان ثابتة",
     ],
-    image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&h=600&fit=crop",
+    image: "/assets/services/bedding.jpeg",
   },
   {
     title: "الملايات",
@@ -58,7 +58,8 @@ const services = [
     image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&h=600&fit=crop",
   },
   {
-    title: "تجديد الأرائك",
+      title: "تجديد الركن القديمة",
+    
     description:
       "خدمة احترافية لتجديد وإعادة تأهيل الأرائك القديمة لتبدو كالجديدة. نقوم بتغيير القماش وإصلاح الهيكل وتجديد الحشوات.",
     features: [
@@ -68,7 +69,7 @@ const services = [
       "تصميم حسب الطلب",
       "ضمان على العمل",
     ],
-    image: "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=800&h=600&fit=crop",
+    image: "/assets/services/renovation.png"
   },
 ];
 

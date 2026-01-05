@@ -10,12 +10,12 @@ const galleryImages = [
     category: "أرائك",
   },
   {
-    src: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=400&fit=crop",
+    src: "/assets/gallery/2.jpeg",
     alt: "غرفة معيشة",
     category: "غرف معيشة",
   },
   {
-    src: "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&h=400&fit=crop",
+    src: "/assets/gallery/3.jpeg",
     alt: "ستائر أنيقة",
     category: "ستائر",
   },

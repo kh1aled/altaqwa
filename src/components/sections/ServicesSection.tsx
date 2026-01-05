@@ -6,32 +6,27 @@ const services = [
   {
     title: "كفرات الركن",
     description: "كفرات أنيقة لحماية وتجميل أرائككم بتصاميم عصرية وألوان متنوعة",
-    image: "https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400&h=300&fit=crop",
-    icon: "🛋️",
+    image: "/assets/services/cover.png",
   },
   {
     title: "الستائر",
     description: "ستائر فاخرة بأحدث التصاميم لتزيين نوافذكم وإضفاء لمسة جمالية",
-    image: "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=400&h=300&fit=crop",
-    icon: "🪟",
+    image: "/assets/services/curtains.png",
   },
   {
     title: "بياضات الركن",
     description: "وسائد وبطاطين مريحة وأنيقة لراحة مثالية في منزلكم",
-    image: "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=400&h=300&fit=crop",
-    icon: "🛏️",
+    image: "/assets/services/bedding.jpeg",
   },
   {
     title: "الملايات",
     description: "ملايات قطنية فاخرة لنوم هادئ ومريح بجودة عالية",
-    image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop",
-    icon: "✨",
+    image: "/assets/services/mattresses.jpeg",
   },
   {
-    title: "تجديد الأرائك",
+    title: "تجديد الركن القديمة",
     description: "خدمة تجديد وإعادة تأهيل الأرائك القديمة لتبدو كالجديدة",
-    image: "https://images.unsplash.com/photo-1506439773649-6e0eb8cfb237?w=400&h=300&fit=crop",
-    icon: "🔧",
+    image: "/assets/services/renovation.png",
   },
 ];
 
@@ -57,19 +52,16 @@ export function ServicesSection() {
           {services.map((service, index) => (
             <div
               key={service.title}
-              className="group bg-card rounded-2xl overflow-hidden shadow-soft hover:shadow-medium transition-all duration-300 hover:-translate-y-1 border border-border"
+              className="group bg-card rounded-2xl overflow-hidden shadow-soft hover:shadow-medium transition-all duration-300 hover:-translate-y-1 border border-border cursor-pointer"
               style={{ animationDelay: `${index * 0.1}s` }}
             >
               <div className="relative h-48 overflow-hidden">
                 <img
                   src={service.image}
                   alt={service.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 bg-no-repeat"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 to-transparent" />
-                <div className="absolute bottom-4 right-4 text-4xl">
-                  {service.icon}
-                </div>
               </div>
               <div className="p-6">
                 <h3 className="text-xl font-bold text-foreground mb-2">

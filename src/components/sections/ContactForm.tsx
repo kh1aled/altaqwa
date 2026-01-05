@@ -9,19 +9,19 @@ const contactInfo = [
   {
     icon: Phone,
     title: "الهاتف",
-    value: "+966 50 000 0000",
-    href: "tel:+966500000000",
+    value: "0114936339",
+    href: "tel:+0114936339",
   },
   {
     icon: Mail,
     title: "البريد الإلكتروني",
-    value: "info@altaqwa.com",
-    href: "mailto:info@altaqwa.com",
+    value: "afaf38134@gmail.com",
+    href: "mailto:afaf38134@gmail.com",
   },
   {
     icon: MapPin,
     title: "العنوان",
-    value: "المملكة العربية السعودية",
+    value: "مركز بني مزار المنيا",
     href: null,
   },
   {

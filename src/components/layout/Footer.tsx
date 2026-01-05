@@ -74,22 +74,22 @@ export function Footer() {
             <h4 className="font-bold text-lg mb-6">تواصل معنا</h4>
             <div className="flex flex-col gap-4">
               <a
-                href="tel:+966500000000"
+                href="tel:+0114936339"
                 className="flex items-center gap-3 text-primary-foreground/80 hover:text-gold transition-colors text-sm"
               >
                 <Phone className="w-5 h-5" />
-                <span dir="ltr">+966 50 000 0000</span>
+                <span dir="ltr">0114936339</span>
               </a>
               <a
                 href="mailto:info@altaqwa.com"
                 className="flex items-center gap-3 text-primary-foreground/80 hover:text-gold transition-colors text-sm"
               >
                 <Mail className="w-5 h-5" />
-                <span>info@altaqwa.com</span>
+                <span>afaf38134@gmail.com</span>
               </a>
               <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                 <MapPin className="w-5 h-5 shrink-0" />
-                <span>المملكة العربية السعودية</span>
+                <span>مركز بني مزار المنيا</span>
               </div>
               <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                 <Clock className="w-5 h-5 shrink-0" />
@@ -103,6 +103,9 @@ export function Footer() {
         <div className="mt-12 pt-8 border-t border-primary-foreground/10 text-center">
           <p className="text-primary-foreground/60 text-sm">
             © {new Date().getFullYear()} التقوى للمفروشات. جميع الحقوق محفوظة.
+          </p>
+          <p className="text-primary-foreground/60 text-sm">
+             تم تصميم وتطوير الموقع بواسطة المهندس خالد حمدي 01159107545
           </p>
         </div>
       </div>

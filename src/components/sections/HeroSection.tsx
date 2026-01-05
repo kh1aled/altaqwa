@@ -18,8 +18,8 @@ export function HeroSection() {
               <span className="text-sm font-medium text-foreground">أناقة وجودة منذ أكثر من 15 عاماً</span>
             </div>
 
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-foreground leading-tight mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
-              نحول منزلك إلى
+            <h1 className="text-4xl md:text-[3rem] lg:text-[3.75rem] lg:leading- font-bold text-foreground leading-tight mb-6 animate-fade-up" style={{ animationDelay: "0.1s" }}>
+              <span>نحول منزلك إلى</span>
               <span className="block text-gradient">واحة من الراحة والجمال</span>
             </h1>
 
@@ -46,7 +46,7 @@ export function HeroSection() {
                 <div className="text-sm text-muted-foreground">سنة خبرة</div>
               </div>
               <div className="text-center lg:text-right">
-                <div className="text-3xl font-bold text-primary">+5000</div>
+                <div className="text-3xl font-bold text-primary">+1000</div>
                 <div className="text-sm text-muted-foreground">عميل سعيد</div>
               </div>
               <div className="text-center lg:text-right">
@@ -60,7 +60,7 @@ export function HeroSection() {
           <div className="relative animate-fade-up" style={{ animationDelay: "0.2s" }}>
             <div className="relative aspect-[4/3] rounded-3xl overflow-hidden shadow-medium">
               <img
-                src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=600&fit=crop"
+                src="/assets/hero/sofa.jpeg"
                 alt="أريكة فاخرة في غرفة معيشة أنيقة"
                 className="w-full h-full object-cover"
               />

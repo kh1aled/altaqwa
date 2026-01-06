@@ -1,73 +1,111 @@
-# Welcome to your Lovable project
+# Project Overview
 
-## Project info
+This is a modern frontend web application built using **React**, **TypeScript**, **Vite**, **Tailwind CSS**, and **shadcn/ui**. The project follows a clean, scalable structure suitable for real-world production use and client delivery.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🚀 Tech Stack
 
-There are several ways of editing your application.
+* **Vite** – Fast build tool and development server
+* **React** – UI library for building interactive interfaces
+* **TypeScript** – Static typing for better code quality
+* **Tailwind CSS** – Utility-first CSS framework
+* **shadcn/ui** – Accessible and customizable UI components
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 📦 Getting Started
 
-Changes made via Lovable will be committed automatically to this repo.
+To run this project locally, make sure you have the following installed:
 
-**Use your preferred IDE**
+* **Node.js** (LTS recommended)
+* **npm** (comes with Node.js)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Installation Steps
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
+```bash
+# 1. Clone the repository
 git clone <YOUR_GIT_URL>
 
-# Step 2: Navigate to the project directory.
+# 2. Navigate to the project directory
 cd <YOUR_PROJECT_NAME>
 
-# Step 3: Install the necessary dependencies.
-npm i
+# 3. Install dependencies
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# 4. Start the development server
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will start with hot-reloading enabled. Open your browser and navigate to the URL shown in the terminal (usually `http://localhost:5173`).
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+---
 
-**Use GitHub Codespaces**
+## 🧱 Project Structure
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```
+src/
+├── components/        # Reusable UI components
+├── pages/             # Page-level components
+├── sections/          # Page sections (Hero, CTA, etc.)
+├── styles/            # Global and custom styles
+├── lib/               # Utility functions and helpers
+├── App.tsx            # Root component
+└── main.tsx           # Application entry point
+```
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 🎨 Styling
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* Tailwind CSS is used for styling and layout
+* Global styles and fonts are configured in `index.css`
+* Design system components are built using shadcn/ui
 
-## How can I deploy this project?
+---
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+## 🛠 Scripts
 
-## Can I connect a custom domain to my Lovable project?
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run preview  # Preview production build locally
+```
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🌍 Deployment
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project can be deployed on any modern hosting platform that supports static or frontend frameworks, such as:
+
+* Vercel
+* Netlify
+* Cloudflare Pages
+* GitHub Pages (with proper configuration)
+
+Build the project using:
+
+```bash
+npm run build
+```
+
+Then deploy the generated `dist/` folder.
+
+---
+
+## 📄 License
+
+This project is provided for educational and commercial use. You are free to modify and extend it as needed for your own projects or clients.
+
+---
+
+## ✨ Notes
+
+* The codebase is clean and ready for customization
+* Suitable for company websites, landing pages, and service-based projects
+* Easy to extend with backend APIs or CMS integration
+
+---
+
+Developed By Eng khaled hamdy
+01159107545

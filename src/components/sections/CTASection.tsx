@@ -2,7 +2,7 @@ import { Phone, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function CTASection() {
-  const whatsappNumber = "0114936339";
+  const whatsappNumber = "201149236339";
 
   return (
     <section className="py-20 bg-primary relative overflow-hidden">
@@ -21,7 +21,7 @@ export function CTASection() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button variant="accent" size="xl" asChild>
-              <a href="tel:+0114936339" className="flex items-center gap-2">
+              <a href="tel:+201149236339" className="flex items-center gap-2">
                 <Phone className="w-5 h-5" />
                 <span>اتصل بنا الآن</span>
               </a>
